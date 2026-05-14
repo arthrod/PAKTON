@@ -7,9 +7,7 @@
 aiohappyeyeballs==2.3.5
     # via aiohttp
 aiohttp==3.10.2
-    # via
-    #   langchain
-    #   voyageai
+    # via voyageai
 aiolimiter==1.1.0
     # via voyageai
 aiosignal==1.3.1
@@ -58,6 +56,8 @@ frozenlist==1.4.1
     #   aiosignal
 fsspec==2024.6.1
     # via huggingface-hub
+greenlet==3.5.0
+    # via sqlalchemy
 h11==0.14.0
     # via httpcore
 httpcore==1.0.5
@@ -66,6 +66,7 @@ httpx==0.27.0
     # via
     #   anthropic
     #   cohere
+    #   langsmith
     #   openai
 httpx-sse==0.4.0
     # via cohere
@@ -89,15 +90,15 @@ jsonpatch==1.33
     # via langchain-core
 jsonpointer==3.0.0
     # via jsonpatch
-langchain==0.2.13
+langchain==0.3.30
     # via -r requirements.in
-langchain-core==0.2.30
+langchain-core==0.3.86
     # via
     #   langchain
     #   langchain-text-splitters
-langchain-text-splitters==0.2.2
+langchain-text-splitters==0.3.11
     # via langchain
-langsmith==0.1.99
+langsmith==0.8.4
     # via
     #   langchain
     #   langchain-core
@@ -112,7 +113,6 @@ mypy-extensions==1.0.0
 numpy==1.26.4
     # via
     #   faiss-cpu
-    #   langchain
     #   pandas
     #   pandas-stubs
     #   voyageai
@@ -125,6 +125,7 @@ packaging==24.1
     #   faiss-cpu
     #   huggingface-hub
     #   langchain-core
+    #   langsmith
 pandas==2.2.2
     # via -r requirements.in
 pandas-stubs==2.2.2.240807
@@ -161,8 +162,11 @@ requests==2.32.3
     #   huggingface-hub
     #   langchain
     #   langsmith
+    #   requests-toolbelt
     #   tiktoken
     #   voyageai
+requests-toolbelt==1.0.0
+    # via langsmith
 ruff==0.5.7
     # via -r requirements.in
 s3transfer==0.10.2
@@ -181,7 +185,6 @@ sqlite-vec==0.1.1
     # via -r requirements.in
 tenacity==8.5.0
     # via
-    #   langchain
     #   langchain-core
     #   voyageai
 tiktoken==0.7.0
@@ -222,7 +225,15 @@ urllib3==2.2.2
     #   botocore
     #   requests
     #   types-requests
+uuid-utils==0.15.0
+    # via
+    #   langchain-core
+    #   langsmith
 voyageai==0.2.3
     # via -r requirements.in
+xxhash==3.7.0
+    # via langsmith
 yarl==1.9.4
     # via aiohttp
+zstandard==0.25.0
+    # via langsmith
