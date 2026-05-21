@@ -78,7 +78,7 @@
     "eslint-plugin-unused-imports": "^4.1.4",
     "framer-motion": "^11.11.9",
     "groq-sdk": "^0.13.0",
-    "js-cookie": "^3.0.5",
+    "js-cookie": "^3.0.7",
     "langchain": "^0.3.14",
     "langsmith": "^0.3.3",
     "lodash": "^4.17.21",
